@@ -59,6 +59,8 @@ PkgConfigBR:
   - zlib
 Configure: reconfigure
 ConfigOptions:
+  - CFLAGS="${CFLAGS} -DCONFIG_WOLFSSL_ASN_ALLOW_0_SERIAL"
+  - CXXFLAGS="${CXXFLAGS} -DCONFIG_WOLFSSL_ASN_ALLOW_0_SERIAL"
   # 'aarch64:CFLAGS="${CFLAGS} -march=armv8-a+crypto"'
   - 'arm:--with-arm-target=cortex'
   - 'aarch64:--with-arm-target=cortex'

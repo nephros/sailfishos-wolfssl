@@ -87,6 +87,8 @@ Requires:   %{name}-libs = %{version}-%{release}
 # << build pre
 
 %reconfigure --disable-static \
+    CFLAGS="${CFLAGS} -DCONFIG_WOLFSSL_ASN_ALLOW_0_SERIAL" \
+    CXXFLAGS="${CXXFLAGS} -DCONFIG_WOLFSSL_ASN_ALLOW_0_SERIAL" \
 %ifarch %{arm}
     --with-arm-target=cortex \
 %endif
